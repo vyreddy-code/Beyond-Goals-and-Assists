@@ -26,14 +26,10 @@ The analysis covers 19 competitions, 3,926 matches, 9,306 players and over 13.6 
 ## Data Source
 [StatsBomb Open Data](https://github.com/hudl/open-data)
 
-## Team 5
+Team 5
 - Allison Kramer
 - Athila Koli
 - Xiaoyan Wang
 - Yiheng Chen
 - Michael Lee
 - Yashaswini Reddy Vari
-
-
-- Boston University, Questrom School of Business
-- Professor Mohammad Soltanieh-ha
